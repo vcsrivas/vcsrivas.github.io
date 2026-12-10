@@ -1,12 +1,11 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "hindi.shabd.abhyas",
-    "sha256_cert_fingerprints": [
-      "F9:07:84:F1:85:D5:E5:A5:06:87:45:06:44:FB:78:9F:31:18:3C:A7:87:D6:61:49:2E:94:16:37:92:DE:B7:12",
-      "80:21:AE:34:C4:78:AD:67:42:77:E3:AB:5B:50:DB:2D:0D:C1:2A:DC:19:C1:E7:45:CB:BC:8F:1C:0E:8A:37:F6",
-      "8F:DF:AA:D8:B3:20:79:C6:B2:76:E2:EE:0B:B4:01:7E:1A:5E:65:6C:AD:08:F0:76:DF:A0:4F:35:39:61:90:90"
-    ]
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "hindi.shabd.abhyas",
+      "sha256_cert_fingerprints":
+        ["09:49:EB:BB:03:4E:E0:4A:89:7B:A2:37:86:49:1A:76:BD:33:D7:BC:4C:74:6E:1E:CB:0E:AC:C1:00:B8:5E:13"]
+    }
   }
-}]
+]
