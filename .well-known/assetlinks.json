@@ -1,0 +1,11 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "hindi.shabd.abhyas",
+    "sha256_cert_fingerprints": [
+      "F9:07:84:F1:85:D5:E5:A5:06:87:45:06:44:FB:78:9F:31:18:3C:A7:87:D6:61:49:2E:94:16:37:92:DE:B7:12",
+      "8F:DF:AA:D8:B3:20:79:C6:B2:76:E2:EE:0B:B4:01:7E:1A:5E:65:6C:AD:08:F0:76:DF:A0:4F:35:39:61:90:90"
+    ]
+  }
+}]
